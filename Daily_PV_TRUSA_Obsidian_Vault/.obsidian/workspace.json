@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Notes/Value Flag Register.md",
+                "file": "Formulas/Formula - Combiner AVL (%).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Value Flag Register"
+              "title": "Formula - Combiner AVL (%)"
             }
           }
         ],
@@ -205,8 +205,11 @@
   },
   "active": "a7274305043f0559",
   "lastOpenFiles": [
-    "Notes/Flow Diagrams.md",
+    "Formulas/Formula - Day.md",
+    "Formulas/Formula - Production @100% avail.md",
+    "Formulas/Formula - Actual Plant Availability.md",
     "Notes/Value Flag Register.md",
+    "Notes/Flow Diagrams.md",
     "Notes/Dataview Queries.md",
     "Notes/00 Index.md",
     "Formulas/Formula - Actual Grid Availability.md",
